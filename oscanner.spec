@@ -10,7 +10,7 @@ UNUSED = ("opencv_videoio", "_avif", "_webp", "_imagingft", os.path.join("_tcl_d
 
 a = Analysis(
     ["launch.py"],
-    datas=[("oscanner/data", "oscanner/data"), ("licenses", "licenses"),
+    datas=[("oscanner/data", "oscanner/data"), ("licenses", "licenses"), ("LICENSE", "."),
            *collect_data_files("rapidocr_onnxruntime")],
     hiddenimports=[*collect_submodules("oscanner"), *collect_submodules("rapidocr_onnxruntime"),
                    "mss.windows"],

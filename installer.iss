@@ -33,6 +33,7 @@ Type: filesandordirs; Name: "{app}\_internal"
 [Files]
 Source: "dist\Oscanner\*"; DestDir: "{app}"; Flags: recursesubdirs ignoreversion
 Source: "licenses\*"; DestDir: "{app}\licenses"; Flags: ignoreversion
+Source: "LICENSE"; DestDir: "{app}"; Flags: ignoreversion
 
 [Icons]
 Name: "{autoprograms}\Oscanner"; Filename: "{app}\Oscanner.exe"

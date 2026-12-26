@@ -63,13 +63,17 @@ py -3.11 -m venv .venv
 - `python -m oscanner images <folder>` reads full-window screenshots of the artifact bag.
 - `build.bat` builds `Oscanner.exe` and, if Inno Setup 6 is installed, the installer.
 
-### Author and credits
+### Author, license and credits
 
 | Contact | Link |
 |---|---|
 | Author | [CheemsGalaxy](https://github.com/CheemsGalaxy) |
 | YouTube | [@cheemsnogy](https://www.youtube.com/@cheemsnogy) |
 | Discord | [Community server](https://discord.gg/n7JTT7ssNR) |
+
+Released under the [MIT License](LICENSE).
+
+Copyright (c) 2026 CheemsGalaxy.
 
 Screen regions, reference colours and the stat-name map come from [Inventory Kamera](https://github.com/Andrewthe13th/Inventory_Kamera) (MIT); its license is in `licenses/Inventory_Kamera-LICENSE.txt`. Names come from [AnimeGameData](https://gitlab.com/Dimbreath/animegamedata2), and valid keys from [Genshin Optimizer](https://github.com/frzyc/genshin-optimizer) (MIT).
 
@@ -133,13 +137,17 @@ py -3.11 -m venv .venv
 - `python -m oscanner images <thư mục>` đọc ảnh chụp toàn cửa sổ của túi thánh di vật.
 - `build.bat` tạo `Oscanner.exe`, và tạo thêm bộ cài nếu máy có Inno Setup 6.
 
-### Tác giả và ghi công
+### Tác giả, giấy phép và ghi công
 
 | Liên hệ | Link |
 |---|---|
 | Tác giả | [CheemsGalaxy](https://github.com/CheemsGalaxy) |
 | YouTube | [@cheemsnogy](https://www.youtube.com/@cheemsnogy) |
 | Discord | [Server cộng đồng](https://discord.gg/n7JTT7ssNR) |
+
+Phát hành theo [MIT License](LICENSE).
+
+Copyright (c) 2026 CheemsGalaxy.
 
 Vùng màn hình, màu tham chiếu và bảng tên chỉ số lấy từ [Inventory Kamera](https://github.com/Andrewthe13th/Inventory_Kamera) (MIT); giấy phép nằm ở `licenses/Inventory_Kamera-LICENSE.txt`. Tên lấy từ [AnimeGameData](https://gitlab.com/Dimbreath/animegamedata2), danh sách khóa hợp lệ lấy từ [Genshin Optimizer](https://github.com/frzyc/genshin-optimizer) (MIT).
 
