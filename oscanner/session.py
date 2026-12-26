@@ -14,6 +14,7 @@ import cv2
 from . import __version__, exporter, gamedata
 from .config import Config
 from .parser import Parser
+from .regions import detect
 
 log = logging.getLogger(__name__)
 Progress = Callable[[str, int, int], None]  # stage, done, total
@@ -75,6 +76,10 @@ def _run(config: Config, folder: Path, progress: Progress, cancelled: Callable[[
         window = GameWindow()
         window.cancelled = cancelled
         window.focus()
+        try:
+            detect(window.width, window.height)
+        except ValueError as error:
+            raise GameError(str(error)) from None
         log.info("Game window %dx%d at %d,%d", window.width, window.height, window.left, window.top)
         mouse = Mouse(window)
         mouse.cancelled = cancelled
